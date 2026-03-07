@@ -1,0 +1,4 @@
+.ipynb_checkpoints/
+analytical_orders.parquet
+data_lake.parquet
+README.md
